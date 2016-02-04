@@ -2,7 +2,7 @@
 
 ## List pf participants
 
-* Manu
+* Andrei
 * Daniel
 
 ## Actions
