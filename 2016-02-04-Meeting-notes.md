@@ -1,8 +1,9 @@
 # 2016/02/04 Meeting notes
 
-## List pf participants
+## List of participants
 
 * Andrei
 * Daniel
+* Carlos
 
 ## Actions
