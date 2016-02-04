@@ -2,7 +2,7 @@
 
 ## List pf participants
 
-Manu
-Daniel
+* Manu
+* Daniel
 
 ## Actions
