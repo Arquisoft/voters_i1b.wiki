@@ -3,10 +3,12 @@
 ## List of participants
 
 * Andrei
-* Daniel
+* Daniel Cuesta Suárez
 * Carlos
+
+
+## Actions
 
 * Spark Framework
 * Play Framework
 * Spring Boot
-## Actions
