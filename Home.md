@@ -6,7 +6,7 @@ The REST Voter interface supports POST petitions to a web service, allocated in 
 
      `{"email":"dani@example.com", "password":"1234"}`  
 
-    OR  
+    _OR  _
 
      `<voter> <email>dani@example.com</email><password>1234</password> </voter>`
 
@@ -14,7 +14,7 @@ The REST Voter interface supports POST petitions to a web service, allocated in 
 
      `{"email":"dani@example.com", "password":"1234", "newPassword":"123"}`  
 
-    OR  
+    _OR_ 
 
      `<voter> <email>dani@example.com</email><password>1234</password><newPassword>1234</newPassword> </voter>`  
 
