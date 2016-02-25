@@ -3,12 +3,15 @@
 The REST Voter interface supports POST petitions to a web service, allocated in localhost:8080.
 
 * In order to access Voter info a POST to localhost:8080/user in JSON or XML with the email and password must be made. The information of the user will be returned in JSON format to the user. Examples:
+
      `{"email":"dani@example.com", "password":"1234"}`
+
      `<voter> <email>dani@example.com</email><password>1234</password> </voter>`
 
 * In order to change a Voter password a POST to localhost:8080/changePass in JSON or XML with the email, password and new password must be made. A response OK will be returned if the changes are applied.Examples:
 
      `{"email":"dani@example.com", "password":"1234", "newPassword":"123"}`
+
      `<voter> <email>dani@example.com</email><password>1234</password><newPassword>1234</newPassword> </voter>`
 
 
