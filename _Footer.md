@@ -1,1 +1,1 @@
-2016 - Software Architechture - University of Oviedo
+2016 - Software Architecture - University of Oviedo
