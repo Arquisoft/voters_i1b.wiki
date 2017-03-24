@@ -3,7 +3,7 @@
 ## List of participants
 
 * Andrei
-* Daniel Cuesta Suárez
+* Daniel
 * Carlos
 
 
